@@ -73,3 +73,36 @@ java: getRegistrationNumber() in Taxi cannot override getRegistrationNumber() in
 overridden method is final
 
 This was received because in the super class Vehicle, registrationNumber is declared final and therfore can not be inherited and overridden by its subclasses.
+
+
+Question 3: Polymorphism
+COPY OF OUTPUT:
+
+C:\Users\Obrepong\.jdks\openjdk-27.0.1.1\bin\java.exe "-javaagent:C:\Program Files\JetBrains\IntelliJ IDEA 2026.3\plugins\java\lib\idea_rt.jar=50949" -Dfile.encoding=UTF-8 -Dsun.stdout.encoding=UTF-8 -Dsun.stderr.encoding=UTF-8 -classpath C:\Users\Obrepong\OneDrive\Documents\201\dcit201-assignment1-java-22460615\out\production\q3-polymorphism PayrollTest
+===== EMPLOYEE DETAILS =====
+Staff Id: EMP001 | Name: Ama Mensah | Role: Salaried | Pay: GHS 5000.0
+Staff Id: EMP002 | Name: Kwame Asare | Role: Hourly | Pay: GHS 3800.0
+Staff Id: EMP003 | Name: Akosua Boateng | Role: Commission | Pay: GHS 8003.0
+Staff Id: EMP004 | Name: Kofi Mensah | Role: Intern | Pay: GHS 1200.0
+
+===== TOTAL PAYROLL =====
+Total Payroll: GHS 18003.00
+
+===== BONUS CALCULATIONS =====
+10% Bonus for Ama: GHS 500.00
+15% Bonus for Ama: GHS 750.00
+
+===== EMPLOYEE DESCRIPTIONS =====
+Ama Mensah is on a fixed amount.
+Kwame Asare worked 180.0 hours.
+Akosua Boateng sold GHS 2001.0 worth of goods.
+Kofi Mensah is on a fixed amount.
+
+Process finished with exit code 0
+
+
+ANSWER TO README QUESTION:
+Compile-time polymorphism is shown through method overloading in the payroll class where the method calculateBonus is repeated with different parameters
+Run-time polymorphism is shown through method overriding in most of the subclasses.
+
+Each employee prints the correct role because the array can store objects of subclasses such as Intern and HourlyEmployee since they all inherit from Employee.

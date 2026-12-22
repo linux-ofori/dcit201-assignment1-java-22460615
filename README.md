@@ -35,3 +35,41 @@ If the balance was declared public, any other class would be able to access it d
 
 
 AI was used to explain the use of (.matches) and the function of the try and catch keywords.
+
+
+Question 2: Inheritance
+COPY OF OUTPUT:
+Reg: GR-1234-24 | Capacity: 15
+
+Fare for 20km: GHS50.0
+
+Reg: GR-2345-24 | Capacity: 18 | Route: Madina - Circle
+
+Fare for 20km: GHS26.0
+
+Reg: GR-3456-24 | Capacity: 4 | A/C: Yes
+
+Fare for 20km: GHS40.8
+
+Reg: GR-4567-24 | Capacity: 45 | Company: VIP Jetour
+
+Fare for 20km: GHS80.0
+
+Reg: GR-5678-24 | Capacity: 40 | Company: STC | Has WIFI: Yes
+
+Fare for 20km: GHS135.0
+
+ANSWER TO README QUESTION
+        Vehicle
+    /    |    \
+    /    |     \
+Trotro  Taxi  IntercityBus
+                    |
+                    |
+                VipBus
+
+Compilation Error message:
+java: getRegistrationNumber() in Taxi cannot override getRegistrationNumber() in Vehicle
+overridden method is final
+
+This was received because in the super class Vehicle, registrationNumber is declared final and therfore can not be inherited and overridden by its subclasses.

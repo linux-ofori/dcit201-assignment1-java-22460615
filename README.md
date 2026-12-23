@@ -106,3 +106,39 @@ Compile-time polymorphism is shown through method overloading in the payroll cla
 Run-time polymorphism is shown through method overriding in most of the subclasses.
 
 Each employee prints the correct role because the array can store objects of subclasses such as Intern and HourlyEmployee since they all inherit from Employee.
+
+Q4 - Abstraction
+COPY OF OUTPUT
+
+     SENDING NOTIFICATIONS     
+Channel: SMS
+Recipient: 0241434567
+Message: Hello! Dear customer.
+Cost: 0.0
+------------------------
+Channel: SMS
+Recipient: 0551234567
+Message: Dear customer, your payment ha...
+Cost: 0.05
+------------------------
+Channel: Email
+Recipient: ama@gmail.com
+Message: Welcome! Your account has been...
+Cost: 0.0
+------------------------
+Channel: Push Notification
+Recipient: tok_12345678
+Message: You have a new notification.
+Cost: 0.0
+------------------------
+Recipient is invalid
+------------------------
+Total notification cost: GHS 0.05
+SCHEDULING NOTIFICATIONS    
+SMS Notification is scheduled for 2026-12-25 10:00
+SMS Notification is scheduled for 2026-12-25 10:00
+Email Notification scheduled for 2026-12-25 10:00
+
+ANSWER TO README QUESTION
+COMPILER ERROR: java: Notification is abstract; cannot be instantiated
+This error occurs because Notification was declared as an abstract class and abstract classes cannot be used to create objects directly.

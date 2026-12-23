@@ -6,6 +6,7 @@
       <module fileurl="file://$PROJECT_DIR$/q1-encapsulation/q1-encapsulation.iml" filepath="$PROJECT_DIR$/q1-encapsulation/q1-encapsulation.iml" />
       <module fileurl="file://$PROJECT_DIR$/q2-inheritance/q2-inheritance.iml" filepath="$PROJECT_DIR$/q2-inheritance/q2-inheritance.iml" />
       <module fileurl="file://$PROJECT_DIR$/q3-polymorphism/q3-polymorphism.iml" filepath="$PROJECT_DIR$/q3-polymorphism/q3-polymorphism.iml" />
+      <module fileurl="file://$PROJECT_DIR$/q4-abstraction/q4-abstraction.iml" filepath="$PROJECT_DIR$/q4-abstraction/q4-abstraction.iml" />
     </modules>
   </component>
 </project>
